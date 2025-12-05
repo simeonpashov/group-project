@@ -1,0 +1,14 @@
+D:\програмиране\Online_courses\Data Layer\bin\Debug\net8.0\Data Layer.deps.json
+D:\програмиране\Online_courses\Data Layer\bin\Debug\net8.0\Data Layer.runtimeconfig.json
+D:\програмиране\Online_courses\Data Layer\bin\Debug\net8.0\Data Layer.dll
+D:\програмиране\Online_courses\Data Layer\bin\Debug\net8.0\Data Layer.pdb
+D:\програмиране\Online_courses\Data Layer\obj\Debug\net8.0\Data Layer.csproj.AssemblyReference.cache
+D:\програмиране\Online_courses\Data Layer\obj\Debug\net8.0\Data Layer.GeneratedMSBuildEditorConfig.editorconfig
+D:\програмиране\Online_courses\Data Layer\obj\Debug\net8.0\Data Layer.AssemblyInfoInputs.cache
+D:\програмиране\Online_courses\Data Layer\obj\Debug\net8.0\Data Layer.AssemblyInfo.cs
+D:\програмиране\Online_courses\Data Layer\obj\Debug\net8.0\Data Layer.csproj.CoreCompileInputs.cache
+D:\програмиране\Online_courses\Data Layer\obj\Debug\net8.0\Data Layer.dll
+D:\програмиране\Online_courses\Data Layer\obj\Debug\net8.0\refint\Data Layer.dll
+D:\програмиране\Online_courses\Data Layer\obj\Debug\net8.0\Data Layer.pdb
+D:\програмиране\Online_courses\Data Layer\obj\Debug\net8.0\Data Layer.genruntimeconfig.cache
+D:\програмиране\Online_courses\Data Layer\obj\Debug\net8.0\ref\Data Layer.dll
